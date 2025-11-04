@@ -1,0 +1,33 @@
+{
+  "name": "guild-icon-parser",
+  "version": "1.0.0",
+  "description": "Parser for guild icon lists - converts PNG icons to DDS atlas format",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "dds",
+    "icon",
+    "parser",
+    "atlas",
+    "dxt5"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
+
