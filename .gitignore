@@ -4,5 +4,10 @@ dist/
 .DS_Store
 *.tsbuildinfo
 
-*.md 
-*.png 
+# Ignore test files and large binary files
+*.dds
+*.png
+data/iconlist_guild*.txt
+data/iconlist_guild*.dds
+data/icones/
+test-*.js 
