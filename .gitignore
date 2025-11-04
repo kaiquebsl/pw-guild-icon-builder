@@ -5,9 +5,11 @@ dist/
 *.tsbuildinfo
 
 # Ignore test files and large binary files
+*.md
 *.dds
 *.png
 data/iconlist_guild*.txt
 data/iconlist_guild*.dds
 data/icones/
 test-*.js 
+
